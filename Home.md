@@ -10,7 +10,7 @@ We are very excited to share this dashboard with you and we look forward to hear
 You can find the [Github Repo for Material Drawn here](https://github.com/akshaysoni8707/MaterialDrawn).
 
 
-basic demo of [Material Drawn](https://materialdrawn.000webhostapp.com) .
+basic demo of [Material Drawn](https://material-drawn.herokuapp.com) .
 
 **Coming Soon**
 
